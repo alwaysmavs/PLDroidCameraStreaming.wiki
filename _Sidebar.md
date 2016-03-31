@@ -18,5 +18,5 @@
     - 8.6 [视频滤镜渲染](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki/8-%E9%AB%98%E7%BA%A7%E5%8A%9F%E8%83%BD#Video-filter)
     - 8.7 [动态更改 Orientation](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki/8-%E9%AB%98%E7%BA%A7%E5%8A%9F%E8%83%BD#Dynamically-change-Orientation)
     - 8.8 [网络异常处理](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki/8-%E9%AB%98%E7%BA%A7%E5%8A%9F%E8%83%BD#Network-exception-Handling)
-- 9 [历史纪录](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki/9-%E5%8E%86%E5%8F%B2%E8%AE%B0%E5%BD%95#History)
+- 9 [历史记录](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki/9-%E5%8E%86%E5%8F%B2%E8%AE%B0%E5%BD%95#History)
 - 10 [反馈及意见](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki/10-%E5%8F%8D%E9%A6%88%E5%8F%8A%E6%84%8F%E8%A7%81#Issues)
