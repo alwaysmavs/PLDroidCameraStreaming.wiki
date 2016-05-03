@@ -9,6 +9,15 @@ PLDroidCameraStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，�
   - 具有基本的 Android 开发能力
   - 准备接入七牛云直播
 
-## 3 <a name="SDK-min-requirement"></a>SDK 最低要求
+## 3 <a name="SDK-requirement"></a>SDK 要求
+
+### 3.1 <a name="SDK-min-requirement"></a>最低版本要求
 
 Android 4.0.3(API 15) 及其以上
+
+### 3.2 <a name="SDK-init-requirement"></a>初始化要求
+
+在调用 SDK 之前，需要保证正确初始化 SDK 的 Env，即 `StreamingEnv`，否则在构造核心类 `CameraStreamingManager` 的阶段会抛出异常。具体可参看 [Demo](https://github.com/pili-engineering/PLDroidCameraStreaming/blob/master/PLDroidCameraStreamingDemo/app/src/main/java/com/pili/pldroid/streaming/camera/demo/StreamingApplication.java)。
+```
+StreamingEnv.init(getApplicationContext());
+```
