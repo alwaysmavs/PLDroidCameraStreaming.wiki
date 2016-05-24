@@ -16,13 +16,13 @@ PLDroidCameraStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，�
 Android 4.0.3(API 15) 及其以上
 
 ## 4 <a name="Special-Note"></a>升级版本的特别说明
-### v1.6.0
+### 4.1 <a name="v1.6.0"></a> v1.6.0
 从 [v1.6.0](https://github.com/pili-engineering/PLDroidCameraStreaming/releases/tag/v1.6.0) 开始，在使用 SDK 之前，需要保证 `StreamingEnv` 被正确初始化 ，否则在构造核心类 `CameraStreamingManager` 的阶段会抛出异常。具体可参看 [Demo](https://github.com/pili-engineering/PLDroidCameraStreaming/blob/master/PLDroidCameraStreamingDemo/app/src/main/java/com/pili/pldroid/streaming/camera/demo/StreamingApplication.java)。
 ```
 StreamingEnv.init(getApplicationContext());
 ```
 
-### v1.6.1
+### 4.1 <a name="v1.6.1"></a> v1.6.1
 从 [v1.6.1](https://github.com/pili-engineering/PLDroidCameraStreaming/releases/tag/v1.6.1) 开始，为了便于用户更好地定制化，将 TransformMatrix 信息加入到 `SurfaceTextureCallback#onDrawFrame`。因此更新到 v1.6.1 版本之后，若实现了 `SurfaceTextureCallback` 接口，需要将
 ```
 int onDrawFrame(int texId, int texWidth, int texHeight);
