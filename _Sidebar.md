@@ -2,7 +2,7 @@
 - 2 [阅读对象](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki#Audience)
 - 3 [SDK 要求](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki#SDK-requirement)
     - [最低版本要求](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki#SDK-min-requirement)
-- 4 [特别说明](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki#Special-Note)
+- 4 [升级版本的特别说明](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki#Special-Note)
     - [v1.6.0](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki#v1.6.0)
     - [v1.6.1](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki#v1.6.1)
 - 5 [测试通过的机型](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki/4-%E6%B5%8B%E8%AF%95%E9%80%9A%E8%BF%87%E7%9A%84%E6%9C%BA%E5%9E%8B#Tested-Handset)
