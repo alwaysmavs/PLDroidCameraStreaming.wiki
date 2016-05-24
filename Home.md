@@ -15,7 +15,7 @@ PLDroidCameraStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，�
 
 Android 4.0.3(API 15) 及其以上
 
-## 4 <a name="Special-Note"></a>升级版本的特别说明
+## 4 <a name="Special-Note"></a>版本升级须知
 ### 4.1 <a name="v1.6.0"></a> v1.6.0
 从 [v1.6.0](https://github.com/pili-engineering/PLDroidCameraStreaming/releases/tag/v1.6.0) 开始，在使用 SDK 之前，需要保证 `StreamingEnv` 被正确初始化 ，否则在构造核心类 `CameraStreamingManager` 的阶段会抛出异常。具体可参看 [Demo](https://github.com/pili-engineering/PLDroidCameraStreaming/blob/master/PLDroidCameraStreamingDemo/app/src/main/java/com/pili/pldroid/streaming/camera/demo/StreamingApplication.java)。
 ```
