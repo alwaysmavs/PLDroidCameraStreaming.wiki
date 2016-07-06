@@ -61,7 +61,7 @@ PLDroidCameraStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，�
   - 具有基本的 Android 开发能力
   - 准备接入七牛直播云或已完成七牛直播云接入
 
-<a name="3"></a>
+<a id="3"></a>
 # 3 开发准备
 
 <a id="#3.1"></a>
