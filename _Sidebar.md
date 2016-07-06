@@ -7,7 +7,7 @@
 	- 3.2 [前置条件](https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki#3.2)
 	- 3.3 [混淆](https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki#3.3)
 	- 3.4 [版本升级须知](https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki#3.4)
-- 4 [快速开始](https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki#4)
+- 4 [快速开始](https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki/4-%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
 	- 4.1 [开发环境配置](https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki#4.1)
 	- 4.2 [创建新工程](https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki#4.2)
 	- 4.3 [导入SDK](https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki#4.3)
