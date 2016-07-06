@@ -24,5 +24,5 @@
 	 - 6.1 [码率、fps、分辨率对清晰度及流畅度的影响](https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki/6-%E7%9F%A5%E8%AF%86%E8%A1%A5%E5%85%85%E4%B8%8E%E5%BB%BA%E8%AE%AE#6.1)
 	 - 6.2 [网络异常处理](https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki/6-%E7%9F%A5%E8%AF%86%E8%A1%A5%E5%85%85%E4%B8%8E%E5%BB%BA%E8%AE%AE#6.2)
 	 - 6.3 [丢帧策略](https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki/6-%E7%9F%A5%E8%AF%86%E8%A1%A5%E5%85%85%E4%B8%8E%E5%BB%BA%E8%AE%AE#6.3)
-- 7 [API查询](https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki#7)
+- 7 [API查询](https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki/7-API%E5%8F%82%E8%80%83#7)
 - 8 [历史记录](https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki#8)
