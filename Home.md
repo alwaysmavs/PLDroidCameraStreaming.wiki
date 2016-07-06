@@ -1,9 +1,9 @@
-<a id="https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki#1"></a>
+<a id="#1"></a>
 # 1 概述
 
 PLDroidCameraStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，可高度定制化和二次开发。特色是同时支持 H.264 软编／硬编和 AAC 软编／硬编。支持 Android Camera 画面捕获，并进行 H.264 编码，以及支持 Android 麦克风音频采样并进行 AAC 编码；还实现了一套可供开发者选择的编码参数集合，以便灵活调节相应的分辨率和码率；同时，SDK 提供数据源回调接口，用户可进行 Filter 处理。借助 PLDroidCameraStreaming ，开发者可以快速构建一款类似 [Meerkat](https://meerkatapp.co/) 或 [Periscope](https://www.periscope.tv/) 的 Android 直播应用。
 
-<a id="https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki#1.1"></a>
+<a id="#1.1"></a>
 ## 1.1 功能以及版本
 
 | 功能 | 描述 |版本号 |
@@ -26,7 +26,7 @@ PLDroidCameraStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，�
 | ARMv7a 芯片体系架构 || v1.0.0(+) |
 | ARM, ARM64v8a, X86 主流芯片体系架构 || v1.3.3(+) |
 
-<a id="https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki#1.2"></a>
+<a id="#1.2"></a>
 ## 1.2 特性
 
 - 支持 H.264 和 AAC 软编（推荐）
@@ -53,7 +53,7 @@ PLDroidCameraStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，�
 - 支持蓝牙麦克风
 - 支持 ARM, ARMv7a, ARM64v8a, X86 主流芯片体系架构
 
-<a id="https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki#2"></a>
+<a id="#2"></a>
 # 2 阅读对象
 
 本文档为技术文档，需要阅读者：
@@ -61,22 +61,22 @@ PLDroidCameraStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，�
   - 具有基本的 Android 开发能力
   - 准备接入七牛直播云或已完成七牛直播云接入
 
-<a id="https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki#3"></a>
+<a name="#3"></a>
 # 3 开发准备
 
-<a id="https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki#3.1"></a>
+<a id="#3.1"></a>
 ## 3.1 设备以及系统
 
 - 设备要求：搭载 Android 系统的设备
 - 系统要求：Android 4.0.3(API 15) 及其以上
 
-<a id="https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki#3.2"></a>
+<a id="#3.2"></a>
 ## 3.2 前置条件
 
 - 已注册七牛账号
 - 通过 pili@qiniu.com 申请并已开通直播权限（portal 地址）
 
-<a id="https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki#3.3"></a>
+<a id="#3.3"></a>
 ## 3.3 混淆
 
 为了保证正常使用 SDK ，请在 proguard-rules.pro 文件中添加以下代码：
@@ -85,7 +85,7 @@ PLDroidCameraStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，�
 -keep class com.pili.pldroid.streaming.** { *; }
 ```
 
-<a id="https://github.com/alwaysmavs/PLDroidCameraStreaming/wiki#3.4"></a>
+<a id="#3.4"></a>
 ## 3.4 版本升级须知
 
 ### v1.4.6
